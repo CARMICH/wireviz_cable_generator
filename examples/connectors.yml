@@ -1,0 +1,21 @@
+# Starter connector library. Add exact WireConnectionExplorer device refs as they are resolved.
+connectors:
+  J-DATA-32:
+    type: RJ11
+    pinlabels:
+      "1": TX
+      "2": RX
+      "3": GND
+      "32": FIELD
+  DAQM-11:
+    type: DAQ terminal block
+    pinlabels:
+      "1-6": GND
+      "1-8": TX
+      "1-9": RX
+  DAQM-03:
+    type: DAQ terminal block
+    pinlabels:
+      "1-6": GND
+      "1-8": TX
+      "1-9": RX
